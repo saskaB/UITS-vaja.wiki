@@ -1,5 +1,5 @@
-* ## **Kateri kontrolni cilji procesov AI6 oz. AI7 so podprti s storitvijo GitHub in v kolikšni meri so podprti?**
-_Proces AI6 obravnava obvladovanje sprememb, proces AI7 pa nalaganje in akreditiranje rešitev in sprememb._
+* ## **Kateri kontrolni cilji procesov AI6 so podprti s storitvijo GitHub in v kolikšni meri so podprti?**
+_Proces AI6 obravnava obvladovanje sprememb._
 * **AI6.1 Standardi in postopki sprememb (Change Standards and Procedures)**: GitHub ima vzpostavljene standarde in postopke za beleženje sprememb - postopki potekajo avtomatizirano.
 
 * **AI6.2 Ocena vpliva, razvrščanje po pomembnosti in odobravanje (Impact Assessment, Prioritisation and Authorisation)**
